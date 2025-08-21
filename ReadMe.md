@@ -4,14 +4,6 @@
 
 **Skill Swap** is a web application that allows users to share and exchange skills with others. Users can add their skills, browse available skills, and connect with other members to learn or collaborate.
 
-## Team members
-
-* Anna Bilokon
-* Punam Ahirrao
-* Kalpana Siddappa
-* Jim Jonatan Ojala
-* Daniel Hans Ragnar Jäderberg
-
 ## Features Available
 
 **1. User Authentication**
