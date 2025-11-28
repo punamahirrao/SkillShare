@@ -28,7 +28,11 @@ SECRET_KEY = 'django-insecure-+88t5k-_1@x&t-jco6@nymbmn287vce4aj2zezz+xv%%vt2v5*
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'skillswap-app-bpcydwdxdahwgcg8.swedencentral-01.azurewebsites.net',
+]
 
 
 # Application definition
